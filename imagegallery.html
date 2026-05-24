@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <header>
+    <h1>📷 Photo Gallery</h1>
+    <p>A collection of beautiful moments</p>
+  </header>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filter('all', this)">All</button>
+    <button class="filter-btn" onclick="filter('nature', this)">Nature</button>
+    <button class="filter-btn" onclick="filter('city', this)">City</button>
+    <button class="filter-btn" onclick="filter('travel', this)">Travel</button>
+  </div>
+
+  <div class="gallery" id="gallery">
+    <div class="img-card" data-cat="nature">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Mountains"/>
+      <div class="overlay"><span>Mountains</span></div>
+    </div>
+    <div class="img-card" data-cat="city">
+      <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=400" alt="City Lights"/>
+      <div class="overlay"><span>City Lights</span></div>
+    </div>
+    <div class="img-card" data-cat="travel">
+      <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=400" alt="Beach"/>
+      <div class="overlay"><span>Beach</span></div>
+    </div>
+    <div class="img-card" data-cat="nature">
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400" alt="Forest"/>
+      <div class="overlay"><span>Forest</span></div>
+    </div>
+    <div class="img-card" data-cat="city">
+      <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400" alt="Urban"/>
+      <div class="overlay"><span>Urban</span></div>
+    </div>
+    <div class="img-card" data-cat="travel">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400" alt="Sunset"/>
+      <div class="overlay"><span>Sunset</span></div>
+    </div>
+    <div class="img-card" data-cat="nature">
+      <img src="https://images.unsplash.com/photo-1494500764479-0c8f2919a3d8?w=400" alt="Lake"/>
+      <div class="overlay"><span>Lake</span></div>
+    </div>
+    <div class="img-card" data-cat="travel">
+      <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400" alt="Landscape"/>
+      <div class="overlay"><span>Landscape</span></div>
+    </div>
+    <div class="img-card" data-cat="city">
+      <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?w=400" alt="Night City"/>
+      <div class="overlay"><span>Night City</span></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
